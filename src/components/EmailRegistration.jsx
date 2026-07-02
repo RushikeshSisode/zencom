@@ -85,7 +85,7 @@ export default function EmailRegistration({ selectedPlan, billingCycle }) {
           )}
         </form>
 
-        <p className="registration-note">No credit card required. Cancel anytime.</p>
+        <p className="registration-note">No credit card required. You can Cancel anytime.</p>
       </div>
     </section>
   )
